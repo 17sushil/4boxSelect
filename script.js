@@ -21,11 +21,13 @@ box.innerText=defaultText;
 box.addEventListener("mouseenter",()=>{
     box.style.backgroundColor=Colors[i];
     box.innerText=Texts[i];
+    box.style.boxShadow=`0px 0px 20px ${Colors[i]}`;
 })
 
 
 box.addEventListener("mouseleave",()=>{
     box.style.backgroundColor=defaultColor;
     box.innerText=defaultText;
+    box.style.boxShadow=`none`;
 })              
 }
